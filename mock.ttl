@@ -1,0 +1,20 @@
+@prefix ph: <http://example.org/pharma/> .
+ph:D001 a ph:Drug ; ph:drugName "Drug Alpha" ; ph:investigatedIn ph:CT001, ph:CT004 ; ph:hasReportedEvent ph:AE001, ph:AE004 .
+ph:D002 a ph:Drug ; ph:drugName "Drug Beta" ; ph:investigatedIn ph:CT002 ; ph:hasReportedEvent ph:AE002 .
+ph:D003 a ph:Drug ; ph:drugName "Drug Gamma" ; ph:investigatedIn ph:CT003 ; ph:hasReportedEvent ph:AE003 .
+ph:D004 a ph:Drug ; ph:drugName "Drug Delta" ; ph:investigatedIn ph:CT005 .
+ph:D005 a ph:Drug ; ph:drugName "Drug Epsilon" ; ph:investigatedIn ph:CT006 ; ph:hasReportedEvent ph:AE005 .
+ph:DM ph:diseaseName "Diabetes" .
+ph:CA ph:diseaseName "Cancer" .
+ph:AS ph:diseaseName "Asthma" .
+ph:CT001 a ph:ClinicalTrial ; ph:studiesDisease ph:DM ; ph:hasPhase "Phase 3" .
+ph:CT002 a ph:ClinicalTrial ; ph:studiesDisease ph:CA ; ph:hasPhase "Phase 2" .
+ph:CT003 a ph:ClinicalTrial ; ph:studiesDisease ph:DM ; ph:hasPhase "Phase 4" .
+ph:CT004 a ph:ClinicalTrial ; ph:studiesDisease ph:AS ; ph:hasPhase "Phase 2" .
+ph:CT005 a ph:ClinicalTrial ; ph:studiesDisease ph:DM ; ph:hasPhase "Phase 3" .
+ph:CT006 a ph:ClinicalTrial ; ph:studiesDisease ph:CA ; ph:hasPhase "Phase 1" .
+ph:AE001 ph:eventName "Nausea" ; ph:hasSeverity "Mild" .
+ph:AE002 ph:eventName "Headache" ; ph:hasSeverity "Moderate" .
+ph:AE003 ph:eventName "Dizziness" ; ph:hasSeverity "Mild" .
+ph:AE004 ph:eventName "Fatigue" ; ph:hasSeverity "Moderate" .
+ph:AE005 ph:eventName "Rash" ; ph:hasSeverity "Severe" .
