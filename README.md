@@ -1,6 +1,6 @@
 # Trial Atlas | Pharma GraphRAG demo
 
-![Alt text](https://example.com/image.png)
+![Alt text](https://github.com/dr-ronak/virtual_graph_stardog_pharma_domain/blob/main/Screenshot%202026-12-20%20234321.png)
 
 Use Python 3.12. Extract the archive and open a terminal in the pharma folder.
 
