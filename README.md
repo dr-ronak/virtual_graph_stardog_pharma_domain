@@ -1,5 +1,7 @@
 # Trial Atlas | Pharma GraphRAG demo
 
+![Alt text](https://example.com/image.png)
+
 Use Python 3.12. Extract the archive and open a terminal in the pharma folder.
 
     python -m venv .venv
